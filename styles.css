@@ -144,4 +144,34 @@ padding-bottom: 1.5rem;
    color: #fff;
    padding-right: 15px;
  }
-
+footer{
+   background-color: #232323;
+   height: 40vh;
+   position: relative;
+}
+footer h3{
+   color: white;
+   font-size: 80px;
+   text-transform: capitalize;
+   width: 100px;
+   font-weight: 400;
+   margin-left: 70px;
+}
+footer span{
+   border: 1px solid #484747;
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #484747;
+    position: absolute;
+    bottom:0;
+    right: 0;
+    margin-right: 30px;
+}
+.footer-black{
+   background-color: black;
+   height: 20vh;
+}
